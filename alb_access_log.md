@@ -35,3 +35,8 @@ aws_application_load_balancer:
 ### 出力ファイル
 
 `tmp/results/yyyymmdd_HHMM_ss/aws_application_load_balancer/{name}.tsv`
+
+### 参考
+
+- https://docs.aws.amazon.com/ja_jp/elasticloadbalancing/latest/application/load-balancer-access-logs.html
+
