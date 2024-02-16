@@ -9,7 +9,7 @@
 
 ```yaml
 aws_cloudwatch_metric:
-  - account_id:1234567890
+  - account_id: 1234567890
     region: ap-northeast-1
     start_time: 2024/01/26 10:03:00
     end_time: 2024/01/26 13:43:00
