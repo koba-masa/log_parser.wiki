@@ -13,12 +13,12 @@
 ||timezone||タイムゾーン||
 ||period||取得する対象の時間(utc)||
 ||filename||結果を出力するファイル名||
-||metrics|||[参考](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/cloudwatch/get-metric-data.html)|
+||metrics||メトリクス情報||
 |||id|||
 |||namespace|メトリクスの名前空間||
 |||name|メトリクス名||
 |||stat|集計方法||
-|||dimensions|ディメンション|[参考](https://docs.aws.amazon.com/ja_jp/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html#Dimension)|
+|||dimensions|ディメンション||
 
 ### 記載例
 
