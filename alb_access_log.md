@@ -4,6 +4,14 @@
 
 ### 設定
 
+||項目|概要|備考|
+|:--|:--|:--|:--|
+|aws_application_load_balancer|name|結果を出力するファイル名||
+||account_id|AWSアカウント||
+||region|バケットのリージョン||
+||bucket|バケット名||
+||prefix|プレフィックス||
+||target_datetime|取得する対象の時間(utc)||
 
 #### 記載例
 
