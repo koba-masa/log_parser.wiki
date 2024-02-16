@@ -5,6 +5,8 @@
 ### 設定
 
 
+#### 記載例
+
 ```yaml
 aws_application_load_balancer:
   - name: sample
@@ -22,6 +24,6 @@ aws_application_load_balancer:
 
 ```
 
-## 出力ファイル
+### 出力ファイル
 
 `tmp/results/yyyymmdd_HHMM_ss/aws_application_load_balancer/{name}.tsv`
